@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anita Intermediate College Bonafide Certificate</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', serif;
+            margin: 0;
+            padding: 40px;
+            background: white;
+            width: 800px;
+            height: 1000px;
+            position: relative;
+        }
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            border-bottom: 3px solid #000;
+            padding-bottom: 20px;
+        }
+        .college-name {
+            font-size: 32px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .location {
+            font-size: 16px;
+            margin: 5px 0;
+            letter-spacing: 2px;
+        }
+        .ref-info {
+            display: flex;
+            justify-content: space-between;
+            margin: 30px 0;
+            font-size: 14px;
+        }
+        .certificate-title {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin: 30px 0;
+            text-decoration: underline;
+        }
+        .content {
+            font-size: 14px;
+            line-height: 1.8;
+            margin: 30px 0;
+            text-align: justify;
+        }
+        .fee-section {
+            margin: 30px 0;
+        }
+        .fee-list {
+            margin: 20px 0;
+        }
+        .fee-item {
+            display: flex;
+            justify-content: space-between;
+            margin: 8px 0;
+            padding: 5px 0;
+        }
+        .total-fee {
+            border-top: 2px solid #000;
+            font-weight: bold;
+            margin-top: 15px;
+            padding-top: 10px;
+        }
+        .bank-details {
+            margin: 40px 0;
+            font-size: 14px;
+        }
+        .bank-item {
+            margin: 8px 0;
+        }
+        .signature-section {
+            position: absolute;
+            bottom: 100px;
+            right: 80px;
+            text-align: center;
+        }
+        .signature-line {
+            border-top: 1px solid #000;
+            width: 150px;
+            margin: 50px auto 10px;
+        }
+        .logo {
+            position: absolute;
+            top: 40px;
+            left: 40px;
+            width: 60px;
+            height: 60px;
+            border: 2px solid #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+    <div class="logo">LOGO</div>
+    
+    <div class="header">
+        <div class="college-name">Anita Intermediate College</div>
+        <div class="location">KANKE, RANCHI, JHARKHAND</div>
+    </div>
+
+    <div class="ref-info">
+        <div>Ref No: {{refNo}}</div>
+        <div>Date: {{date}}</div>
+    </div>
+
+    <div class="certificate-title">BONAFIDE CERTIFICATE</div>
+
+    <div class="content">
+        This is certify that Mr. / Miss <strong>{{name}}</strong>
+        S/O, D/O Shri <strong>{{fatherName}}</strong> Village <strong>{{village}}</strong>
+        P.O <strong>{{village}}</strong> Dist. <strong>{{district}}</strong> (Jharkhand)
+        is a Bonafide Student of Anita Intermediate College, Kanke, Ranchi. The
+        Academic Session is from {{academicSession}}, Stream - {{stream}}
+        Class {{class}}, Roll No {{rollNo}}. The duration of the course is of one year.
+        Non refundable fee structure of our College/ University is as following:
+    </div>
+
+    <div class="fee-section">
+        <div class="fee-list">
+            <div class="fee-item">
+                <span>1. Education Fee</span>
+                <span>{{educationFee}}</span>
+            </div>
+            <div class="fee-item">
+                <span>2. Examination Fee</span>
+                <span>{{examinationFee}}</span>
+            </div>
+            <div class="fee-item">
+                <span>3. Game Fee</span>
+                <span>{{gameFee}}</span>
+            </div>
+            <div class="fee-item">
+                <span>4. Library Fee</span>
+                <span>{{libraryFee}}</span>
+            </div>
+            <div class="fee-item">
+                <span>5. Medical Fee</span>
+                <span>{{medicalFee}}</span>
+            </div>
+            <div class="fee-item">
+                <span>6. Other Fee</span>
+                <span>{{otherFee}}</span>
+            </div>
+            <div class="fee-item total-fee">
+                <span><strong>Total Fee</strong></span>
+                <span><strong>{{totalFee}}</strong></span>
+            </div>
+        </div>
+    </div>
+
+    <div class="bank-details">
+        <div class="bank-item"><strong>Institute's Bank Name:</strong> {{bankName}}</div>
+        <div class="bank-item"><strong>Account No.:</strong> {{accountNo}}</div>
+        <div class="bank-item"><strong>IFSC CODE:</strong> {{ifscCode}}</div>
+    </div>
+
+    <div class="signature-section">
+        <div class="signature-line"></div>
+        <div><strong>Principal</strong></div>
+        <div>Principal</div>
+        <div>Anita Intermediate College</div>
+        <div>Kanke, Ranchi</div>
+    </div>
+</body>
+</html>

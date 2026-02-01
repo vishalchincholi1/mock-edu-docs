@@ -1,0 +1,216 @@
+[
+    {
+      "id": 3,
+      "gender": "male",
+      "personalInfo": {
+        "name": "AMIT KUMAR SHARMA",
+        "fatherName": "VINOD SHARMA",
+        "motherName": "KAVITA SHARMA",
+        "dateOfBirth": "10-11-2003",
+        "mobileNumber": "9876543212",
+        "email": "amit.sharma@gmail.com",
+        "address": {
+          "village": "DORANDA",
+          "district": "RANCHI",
+          "state": "JHARKHAND"
+        }
+      },
+      "aadhaar": {
+        "number": "3456-7890-1234",
+        "otr": "240100113678901",
+        "kycStatus": "Completed",
+        "seedingStatus": "Seeded"
+      },
+      "nitPatna": {
+        "rollNo": "2106112",
+        "enrollmentNo": "210895",
+        "examSession": "JAN-JUN_2025",
+        "branch": "B.Tech-CSE",
+        "transactionStatus": "SUCCESS",
+        "transactionId": "7103290885748",
+        "transactionDate": "09/01/2025",
+        "payMode": "UPI",
+        "fees": {
+          "tuitionFee": 2000,
+          "registrationFee": 1000,
+          "examinationFee": 1000,
+          "studentActivityFee": 750,
+          "studentWelfareFund": 750,
+          "libraryFee": 500,
+          "itInfrastructureFee": 500,
+          "medicalInsuranceFee": 0,
+          "hostelFee": 0,
+          "hostelManagementFee": 0,
+          "messAdvance": 0,
+          "hostelSecurityMoney": 0,
+          "lateFine": 0,
+          "finalFee": 6500
+        }
+      },
+      "anitaCollege": {
+        "refNo": "323/AC",
+        "date": "27/02/25",
+        "rollNo": "113",
+        "academicSession": "2024 to 2025",
+        "stream": "SCIENCE",
+        "class": "12th B",
+        "fees": {
+          "educationFee": 10200.00,
+          "examinationFee": 900.00,
+          "gameFee": 300.00,
+          "libraryFee": 600.00,
+          "medicalFee": 100.00,
+          "otherFee": 3240.00,
+          "totalFee": 15340.00
+        },
+        "bankDetails": {
+          "bankName": "PUNJAB NATIONAL BANK, Kanke Branch",
+          "accountNo": "006201074356",
+          "ifscCode": "PUNB0006220"
+        }
+      },
+      "jharkhandBoard": {
+        "rollCode": "13120",
+        "rollNo": "10223",
+        "registrationNo": "11120-RE-0223-23",
+        "faculty": "SCIENCE",
+        "collegeName": "ANITA INTERMEDIATE COLLEGE KANKE RANCHI",
+        "studentName": "AMIT KUMAR SHARMA",
+        "fatherName": "VINOD SHARMA",
+        "motherName": "KAVITA SHARMA",
+        "subjects": [
+          { "name": "ENGLISH-A", "fullMarks": 50, "marksObtained": 35 },
+          { "name": "PHYSICS", "fullMarks": 50, "marksObtained": 43 },
+          { "name": "CHEMISTRY", "fullMarks": 50, "marksObtained": 37 },
+          { "name": "BIOLOGY", "fullMarks": 50, "marksObtained": 39 },
+          { "name": "COMPUTER SCIENCE", "fullMarks": 50, "marksObtained": 41 }
+        ],
+        "aggregate": 195,
+        "result": "PROMOTED",
+        "date": "17-05-2024",
+        "place": "RANCHI"
+      },
+      "bankAccount": {
+        "bankName": "Indian Bank",
+        "branchName": "KANKE",
+        "accountNo": "502850141236",
+        "ifscCode": "IDIB0000502",
+        "micrCode": "834019003",
+        "customerName": "AMIT KUMAR SHARMA",
+        "fatherName": "VINOD SHARMA",
+        "address": "AT LAL POKHAR UCHRI KALA NEAR ELK CROSSING PO HATJORI MARAL",
+        "city": "Vaishali",
+        "pincode": "844101",
+        "mobileNo": "9876543212",
+        "dateOfOpening": "17/06/2019",
+        "nomineeName": "Vinod Sharma"
+      }
+    },
+    {
+      "id": 4,
+      "gender": "female",
+      "personalInfo": {
+        "name": "SNEHA SINGH",
+        "fatherName": "MANOJ SINGH",
+        "motherName": "REKHA SINGH",
+        "dateOfBirth": "05-09-2003",
+        "mobileNumber": "9876543213",
+        "email": "sneha.singh@gmail.com",
+        "address": {
+          "village": "KANKE",
+          "district": "RANCHI",
+          "state": "JHARKHAND"
+        }
+      },
+      "aadhaar": {
+        "number": "4567-8901-2345",
+        "otr": "240100113789012",
+        "kycStatus": "Completed",
+        "seedingStatus": "Seeded"
+      },
+      "nitPatna": {
+        "rollNo": "2106113",
+        "enrollmentNo": "210896",
+        "examSession": "JAN-JUN_2025",
+        "branch": "B.Tech-CSE",
+        "transactionStatus": "SUCCESS",
+        "transactionId": "7103290885749",
+        "transactionDate": "09/01/2025",
+        "payMode": "UPI",
+        "fees": {
+          "tuitionFee": 2000,
+          "registrationFee": 1000,
+          "examinationFee": 1000,
+          "studentActivityFee": 750,
+          "studentWelfareFund": 750,
+          "libraryFee": 500,
+          "itInfrastructureFee": 500,
+          "medicalInsuranceFee": 0,
+          "hostelFee": 0,
+          "hostelManagementFee": 0,
+          "messAdvance": 0,
+          "hostelSecurityMoney": 0,
+          "lateFine": 0,
+          "finalFee": 6500
+        }
+      },
+      "anitaCollege": {
+        "refNo": "324/AC",
+        "date": "27/02/25",
+        "rollNo": "114",
+        "academicSession": "2024 to 2025",
+        "stream": "SCIENCE",
+        "class": "12th B",
+        "fees": {
+          "educationFee": 10200.00,
+          "examinationFee": 900.00,
+          "gameFee": 300.00,
+          "libraryFee": 600.00,
+          "medicalFee": 100.00,
+          "otherFee": 3240.00,
+          "totalFee": 15340.00
+        },
+        "bankDetails": {
+          "bankName": "PUNJAB NATIONAL BANK, Kanke Branch",
+          "accountNo": "006201074357",
+          "ifscCode": "PUNB0006220"
+        }
+      },
+      "jharkhandBoard": {
+        "rollCode": "13120",
+        "rollNo": "10224",
+        "registrationNo": "11120-RE-0224-23",
+        "faculty": "SCIENCE",
+        "collegeName": "ANITA INTERMEDIATE COLLEGE KANKE RANCHI",
+        "studentName": "SNEHA SINGH",
+        "fatherName": "MANOJ SINGH",
+        "motherName": "REKHA SINGH",
+        "subjects": [
+          { "name": "ENGLISH-A", "fullMarks": 50, "marksObtained": 45 },
+          { "name": "PHYSICS", "fullMarks": 50, "marksObtained": 40 },
+          { "name": "CHEMISTRY", "fullMarks": 50, "marksObtained": 43 },
+          { "name": "BIOLOGY", "fullMarks": 50, "marksObtained": 47 },
+          { "name": "COMPUTER SCIENCE", "fullMarks": 50, "marksObtained": 44 }
+        ],
+        "aggregate": 219,
+        "result": "PROMOTED",
+        "date": "17-05-2024",
+        "place": "RANCHI"
+      },
+      "bankAccount": {
+        "bankName": "Indian Bank",
+        "branchName": "KANKE",
+        "accountNo": "502850141237",
+        "ifscCode": "IDIB0000502",
+        "micrCode": "834019003",
+        "customerName": "SNEHA SINGH",
+        "fatherName": "MANOJ SINGH",
+        "address": "AT LAL POKHAR UCHRI KALA NEAR ELK CROSSING PO HATJORI MARAL",
+        "city": "Vaishali",
+        "pincode": "844101",
+        "mobileNo": "9876543213",
+        "dateOfOpening": "18/06/2019",
+        "nomineeName": "Manoj Singh"
+      }
+    }
+]

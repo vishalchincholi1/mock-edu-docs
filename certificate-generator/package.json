@@ -1,0 +1,16 @@
+{
+  "name": "certificate-generator",
+  "version": "1.0.0",
+  "description": "Generate certificate images for student test data",
+  "main": "generate-certificates.js",
+  "scripts": {
+    "generate": "node generate-certificates.js",
+    "install-deps": "npm install"
+  },
+  "dependencies": {
+    "puppeteer": "^21.0.0",
+    "fs-extra": "^11.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}

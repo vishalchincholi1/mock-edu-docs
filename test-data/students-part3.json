@@ -1,0 +1,216 @@
+[
+    {
+      "id": 5,
+      "gender": "male",
+      "personalInfo": {
+        "name": "RAVI KUMAR PANDEY",
+        "fatherName": "ASHOK PANDEY",
+        "motherName": "SITA PANDEY",
+        "dateOfBirth": "18-12-2003",
+        "mobileNumber": "9876543214",
+        "email": "ravi.pandey@gmail.com",
+        "address": {
+          "village": "BARIATU",
+          "district": "RANCHI",
+          "state": "JHARKHAND"
+        }
+      },
+      "aadhaar": {
+        "number": "5678-9012-3456",
+        "otr": "240100113890123",
+        "kycStatus": "Completed",
+        "seedingStatus": "Seeded"
+      },
+      "nitPatna": {
+        "rollNo": "2106114",
+        "enrollmentNo": "210897",
+        "examSession": "JAN-JUN_2025",
+        "branch": "B.Tech-CSE",
+        "transactionStatus": "SUCCESS",
+        "transactionId": "7103290885750",
+        "transactionDate": "09/01/2025",
+        "payMode": "UPI",
+        "fees": {
+          "tuitionFee": 2000,
+          "registrationFee": 1000,
+          "examinationFee": 1000,
+          "studentActivityFee": 750,
+          "studentWelfareFund": 750,
+          "libraryFee": 500,
+          "itInfrastructureFee": 500,
+          "medicalInsuranceFee": 0,
+          "hostelFee": 0,
+          "hostelManagementFee": 0,
+          "messAdvance": 0,
+          "hostelSecurityMoney": 0,
+          "lateFine": 0,
+          "finalFee": 6500
+        }
+      },
+      "anitaCollege": {
+        "refNo": "325/AC",
+        "date": "27/02/25",
+        "rollNo": "115",
+        "academicSession": "2024 to 2025",
+        "stream": "SCIENCE",
+        "class": "12th B",
+        "fees": {
+          "educationFee": 10200.00,
+          "examinationFee": 900.00,
+          "gameFee": 300.00,
+          "libraryFee": 600.00,
+          "medicalFee": 100.00,
+          "otherFee": 3240.00,
+          "totalFee": 15340.00
+        },
+        "bankDetails": {
+          "bankName": "PUNJAB NATIONAL BANK, Kanke Branch",
+          "accountNo": "006201074358",
+          "ifscCode": "PUNB0006220"
+        }
+      },
+      "jharkhandBoard": {
+        "rollCode": "13120",
+        "rollNo": "10225",
+        "registrationNo": "11120-RE-0225-23",
+        "faculty": "SCIENCE",
+        "collegeName": "ANITA INTERMEDIATE COLLEGE KANKE RANCHI",
+        "studentName": "RAVI KUMAR PANDEY",
+        "fatherName": "ASHOK PANDEY",
+        "motherName": "SITA PANDEY",
+        "subjects": [
+          { "name": "ENGLISH-A", "fullMarks": 50, "marksObtained": 36 },
+          { "name": "PHYSICS", "fullMarks": 50, "marksObtained": 42 },
+          { "name": "CHEMISTRY", "fullMarks": 50, "marksObtained": 38 },
+          { "name": "BIOLOGY", "fullMarks": 50, "marksObtained": 40 },
+          { "name": "COMPUTER SCIENCE", "fullMarks": 50, "marksObtained": 37 }
+        ],
+        "aggregate": 193,
+        "result": "PROMOTED",
+        "date": "17-05-2024",
+        "place": "RANCHI"
+      },
+      "bankAccount": {
+        "bankName": "Indian Bank",
+        "branchName": "KANKE",
+        "accountNo": "502850141238",
+        "ifscCode": "IDIB0000502",
+        "micrCode": "834019003",
+        "customerName": "RAVI KUMAR PANDEY",
+        "fatherName": "ASHOK PANDEY",
+        "address": "AT LAL POKHAR UCHRI KALA NEAR ELK CROSSING PO HATJORI MARAL",
+        "city": "Vaishali",
+        "pincode": "844101",
+        "mobileNo": "9876543214",
+        "dateOfOpening": "19/06/2019",
+        "nomineeName": "Ashok Pandey"
+      }
+    },
+    {
+      "id": 6,
+      "gender": "female",
+      "personalInfo": {
+        "name": "ANITA KUMARI",
+        "fatherName": "RAMESH KUMAR",
+        "motherName": "GEETA DEVI",
+        "dateOfBirth": "28-04-2003",
+        "mobileNumber": "9876543215",
+        "email": "anita.kumari@gmail.com",
+        "address": {
+          "village": "MORABADI",
+          "district": "RANCHI",
+          "state": "JHARKHAND"
+        }
+      },
+      "aadhaar": {
+        "number": "6789-0123-4567",
+        "otr": "240100113901234",
+        "kycStatus": "Completed",
+        "seedingStatus": "Seeded"
+      },
+      "nitPatna": {
+        "rollNo": "2106115",
+        "enrollmentNo": "210898",
+        "examSession": "JAN-JUN_2025",
+        "branch": "B.Tech-CSE",
+        "transactionStatus": "SUCCESS",
+        "transactionId": "7103290885751",
+        "transactionDate": "09/01/2025",
+        "payMode": "UPI",
+        "fees": {
+          "tuitionFee": 2000,
+          "registrationFee": 1000,
+          "examinationFee": 1000,
+          "studentActivityFee": 750,
+          "studentWelfareFund": 750,
+          "libraryFee": 500,
+          "itInfrastructureFee": 500,
+          "medicalInsuranceFee": 0,
+          "hostelFee": 0,
+          "hostelManagementFee": 0,
+          "messAdvance": 0,
+          "hostelSecurityMoney": 0,
+          "lateFine": 0,
+          "finalFee": 6500
+        }
+      },
+      "anitaCollege": {
+        "refNo": "326/AC",
+        "date": "27/02/25",
+        "rollNo": "116",
+        "academicSession": "2024 to 2025",
+        "stream": "SCIENCE",
+        "class": "12th B",
+        "fees": {
+          "educationFee": 10200.00,
+          "examinationFee": 900.00,
+          "gameFee": 300.00,
+          "libraryFee": 600.00,
+          "medicalFee": 100.00,
+          "otherFee": 3240.00,
+          "totalFee": 15340.00
+        },
+        "bankDetails": {
+          "bankName": "PUNJAB NATIONAL BANK, Kanke Branch",
+          "accountNo": "006201074359",
+          "ifscCode": "PUNB0006220"
+        }
+      },
+      "jharkhandBoard": {
+        "rollCode": "13120",
+        "rollNo": "10226",
+        "registrationNo": "11120-RE-0226-23",
+        "faculty": "SCIENCE",
+        "collegeName": "ANITA INTERMEDIATE COLLEGE KANKE RANCHI",
+        "studentName": "ANITA KUMARI",
+        "fatherName": "RAMESH KUMAR",
+        "motherName": "GEETA DEVI",
+        "subjects": [
+          { "name": "ENGLISH-A", "fullMarks": 50, "marksObtained": 43 },
+          { "name": "PHYSICS", "fullMarks": 50, "marksObtained": 39 },
+          { "name": "CHEMISTRY", "fullMarks": 50, "marksObtained": 45 },
+          { "name": "BIOLOGY", "fullMarks": 50, "marksObtained": 48 },
+          { "name": "COMPUTER SCIENCE", "fullMarks": 50, "marksObtained": 42 }
+        ],
+        "aggregate": 217,
+        "result": "PROMOTED",
+        "date": "17-05-2024",
+        "place": "RANCHI"
+      },
+      "bankAccount": {
+        "bankName": "Indian Bank",
+        "branchName": "KANKE",
+        "accountNo": "502850141239",
+        "ifscCode": "IDIB0000502",
+        "micrCode": "834019003",
+        "customerName": "ANITA KUMARI",
+        "fatherName": "RAMESH KUMAR",
+        "address": "AT LAL POKHAR UCHRI KALA NEAR ELK CROSSING PO HATJORI MARAL",
+        "city": "Vaishali",
+        "pincode": "844101",
+        "mobileNo": "9876543215",
+        "dateOfOpening": "20/06/2019",
+        "nomineeName": "Ramesh Kumar"
+      }
+    }
+]

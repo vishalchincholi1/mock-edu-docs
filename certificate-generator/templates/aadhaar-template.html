@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aadhaar Profile Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: #f5f5f5;
+            width: 800px;
+            height: 600px;
+        }
+        .container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #ff6b35 0%, #f7931e 100%);
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        .otr-section {
+            background: #fff3e0;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+        .otr-title {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 5px;
+        }
+        .otr-number {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            letter-spacing: 2px;
+        }
+        .profile-section {
+            display: flex;
+            padding: 30px;
+            gap: 30px;
+        }
+        .photo-section {
+            flex-shrink: 0;
+        }
+        .photo {
+            width: 120px;
+            height: 150px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+        }
+        .details-section {
+            flex: 1;
+        }
+        .detail-row {
+            display: flex;
+            margin: 15px 0;
+            align-items: center;
+        }
+        .detail-label {
+            font-weight: bold;
+            width: 150px;
+            color: #555;
+            font-size: 14px;
+        }
+        .detail-value {
+            color: #333;
+            font-size: 14px;
+        }
+        .aadhaar-number {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ff6b35;
+            letter-spacing: 1px;
+        }
+        .status-badges {
+            margin-top: 20px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 12px;
+            font-weight: bold;
+            margin-right: 10px;
+            margin-bottom: 5px;
+        }
+        .badge.completed {
+            background: #4caf50;
+            color: white;
+        }
+        .badge.seeded {
+            background: #2196f3;
+            color: white;
+        }
+        .badge.verified {
+            background: #ff9800;
+            color: white;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 15px 30px;
+            border-top: 1px solid #ddd;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Profile Details</h1>
+        </div>
+
+        <div class="otr-section">
+            <div class="otr-title">OTR:-</div>
+            <div class="otr-number">{{otr}}</div>
+        </div>
+
+        <div class="profile-section">
+            <div class="photo-section">
+                <div class="photo">
+                    PROFILE<br>PHOTO
+                </div>
+            </div>
+
+            <div class="details-section">
+                <div class="detail-row">
+                    <span class="detail-label">Name</span>
+                    <span class="detail-value">{{name}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Aadhaar Holder</span>
+                    <span class="detail-value">Self</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Mobile Number</span>
+                    <span class="detail-value">{{mobileNumber}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Email Id</span>
+                    <span class="detail-value">{{email}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Father's Name</span>
+                    <span class="detail-value">{{fatherName}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Mother's Name</span>
+                    <span class="detail-value">{{motherName}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Gender</span>
+                    <span class="detail-value">{{gender}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Aadhaar No.</span>
+                    <span class="detail-value aadhaar-number">{{aadhaarNumber}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Date Of Birth</span>
+                    <span class="detail-value">{{dateOfBirth}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">eKYC Face Auth</span>
+                    <span class="detail-value">{{kycStatus}}</span>
+                </div>
+
+                <div class="detail-row">
+                    <span class="detail-label">Aadhaar Seeding</span>
+                    <span class="detail-value">{{seedingStatus}}</span>
+                </div>
+
+                <div class="status-badges">
+                    <span class="badge completed">{{kycStatus}}</span>
+                    <span class="badge seeded">{{seedingStatus}}</span>
+                    <span class="badge verified">Verified</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            This is a digitally generated profile summary. All information is subject to verification.
+        </div>
+    </div>
+</body>
+</html>

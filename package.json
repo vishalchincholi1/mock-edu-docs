@@ -1,0 +1,44 @@
+{
+  "name": "student-certificate-generator",
+  "version": "1.0.0",
+  "description": "Generate realistic Indian educational certificates and documents for QA testing",
+  "main": "certificate-generator/generate-certificates.js",
+  "scripts": {
+    "setup": "node setup.js",
+    "install-deps": "cd certificate-generator && npm install",
+    "generate": "cd certificate-generator && node generate-certificates.js",
+    "view": "cd certificate-generator && node view-certificates.js",
+    "test-data": "cd test-data && node data-generator.js",
+    "examples": "cd test-data && node example-usage.js",
+    "start": "npm run generate && npm run view",
+    "clean": "rm -rf certificate-generator/generated-certificates/* || rmdir /s /q certificate-generator\\generated-certificates 2>nul || true",
+    "help": "echo 'Available commands:' && echo '  npm run setup     - Initial setup' && echo '  npm run generate  - Generate certificates' && echo '  npm run view      - View generated certificates' && echo '  npm run test-data - Show student data' && echo '  npm run examples  - Show usage examples' && echo '  npm run clean     - Clean generated files'"
+  },
+  "keywords": [
+    "qa-testing",
+    "test-data",
+    "certificates",
+    "pwa",
+    "nodejs",
+    "puppeteer",
+    "indian-documents",
+    "educational-testing",
+    "government-documents",
+    "automation"
+  ],
+  "author": "Vishal Chincholi <vishalchincholi1@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vishalchincholi1/mock-edu-docs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/vishalchincholi1/mock-edu-docs/issues"
+  },
+  "homepage": "https://github.com/vishalchincholi1/mock-edu-docs#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {},
+  "dependencies": {}
+}

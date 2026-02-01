@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bank Account Details</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: white;
+            width: 800px;
+            height: 600px;
+        }
+        .header {
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .guidelines {
+            background: #f0f8ff;
+            padding: 15px;
+            margin-bottom: 20px;
+            font-size: 11px;
+            border: 1px solid #ddd;
+        }
+        .guidelines h3 {
+            margin: 0 0 10px 0;
+            color: #1e3c72;
+        }
+        .photo-section {
+            float: left;
+            width: 120px;
+            height: 150px;
+            border: 2px solid #000;
+            margin: 0 20px 20px 0;
+            background: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #666;
+        }
+        .account-details {
+            background: white;
+            border: 2px solid #000;
+            padding: 20px;
+            margin-top: 20px;
+            clear: both;
+        }
+        .bank-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid #000;
+        }
+        .bank-logo {
+            width: 60px;
+            height: 40px;
+            background: #ff6600;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 12px;
+        }
+        .bank-name {
+            font-size: 16px;
+            font-weight: bold;
+            color: #ff6600;
+        }
+        .account-info {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            font-size: 12px;
+        }
+        .info-row {
+            display: flex;
+            margin: 8px 0;
+            align-items: center;
+        }
+        .info-label {
+            font-weight: bold;
+            width: 120px;
+            color: #333;
+        }
+        .info-value {
+            color: #000;
+        }
+        .account-number {
+            font-size: 16px;
+            font-weight: bold;
+            color: #1e3c72;
+        }
+        .stamp-section {
+            position: absolute;
+            bottom: 100px;
+            right: 100px;
+            width: 120px;
+            height: 80px;
+            border: 2px solid #1e3c72;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 10px;
+            text-align: center;
+            color: #1e3c72;
+            transform: rotate(-15deg);
+        }
+        .footer-note {
+            position: absolute;
+            bottom: 20px;
+            left: 20px;
+            right: 20px;
+            text-align: center;
+            font-size: 10px;
+            color: #666;
+            border-top: 1px solid #ddd;
+            padding-top: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        बचत बैंक - दिशानिर्देश SAVINGS BANK - GUIDELINES
+    </div>
+
+    <div class="guidelines">
+        <h3>Important Guidelines:</h3>
+        <div style="columns: 2; column-gap: 20px; font-size: 10px;">
+            1. Deposits are accepted for any amount at rate of interest applicable from time to time.<br>
+            2. Dividend warrants, cheques etc. in the name of a/c holder only are collected.<br>
+            3. Passbook must accompany withdrawal forms in case of non cheque book accounts and a minimum credit balance of Rs. 250/- should always be maintained.<br>
+            4. If cheque book facility is availed, a minimum credit balance of Rs. 500/- should be maintained.<br>
+            5. Pass book should be carefully preserved, loss thereof should be immediately notified.<br>
+            6. Transfer of an account from one branch to another is permitted against of request.<br>
+            7. Please always quote your nine / ten digit account number. You may download a copy of the rules from our website or obtain the same from the branch.
+        </div>
+    </div>
+
+    <div class="photo-section">
+        PASSPORT<br>SIZE<br>PHOTOGRAPH
+    </div>
+
+    <div class="account-details">
+        <div class="bank-header">
+            <div>
+                <div class="bank-logo">IB</div>
+            </div>
+            <div class="bank-name">Indian Bank</div>
+            <div style="font-size: 12px;">
+                Branch: {{branchName}}<br>
+                MICR Code: {{micrCode}}<br>
+                IFSC: {{ifscCode}}
+            </div>
+        </div>
+
+        <div class="account-info">
+            <div>
+                <div class="info-row">
+                    <span class="info-label">CIF:</span>
+                    <span class="info-value">{{cif}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Name:</span>
+                    <span class="info-value">{{customerName}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">PAN NO:</span>
+                    <span class="info-value">{{panNo}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Mobile No:</span>
+                    <span class="info-value">{{mobileNo}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Mode of Op:</span>
+                    <span class="info-value">SELF</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">D.O.B. (If Minor):</span>
+                    <span class="info-value">N/A</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Email ID:</span>
+                    <span class="info-value">{{email}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Date of A/C Opening:</span>
+                    <span class="info-value">{{dateOfOpening}}</span>
+                </div>
+            </div>
+            <div>
+                <div class="info-row">
+                    <span class="info-label">PPO Number:</span>
+                    <span class="info-value">{{ppoNumber}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Account No:</span>
+                    <span class="info-value account-number">{{accountNo}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">S/D/W of:</span>
+                    <span class="info-value">{{fatherName}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Address:</span>
+                    <span class="info-value">{{address}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">City:</span>
+                    <span class="info-value">{{city}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Pincode:</span>
+                    <span class="info-value">{{pincode}}</span>
+                </div>
+                <div class="info-row">
+                    <span class="info-label">Nominee:</span>
+                    <span class="info-value">{{nomineeName}}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="stamp-section">
+        BANK<br>SEAL<br>& STAMP
+    </div>
+
+    <div class="footer-note">
+        Inform any Change in Your Address or Phone Number to the branch for updation.
+    </div>
+</body>
+</html>
